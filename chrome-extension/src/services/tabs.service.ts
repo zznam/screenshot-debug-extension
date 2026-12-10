@@ -10,7 +10,6 @@ export const handleOnTabRemoved = async (tabId: number) => {
   try {
     await deleteRecords(tabId);
     await detachAiDebugSessionsFromTab(tabId);
-    console.log('handleOnTabRemoved: records deleted ');
 
     const captureTabId = await captureTabStorage.getCaptureTabId();
     if (tabId === captureTabId) {

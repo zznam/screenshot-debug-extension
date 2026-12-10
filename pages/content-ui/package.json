@@ -33,12 +33,12 @@
     "@ffmpeg/ffmpeg": "^0.12.15",
     "@ffmpeg/util": "^0.12.2",
     "@rrweb/types": "2.0.0-alpha.18",
-    "fabric": "7.2.0",
+    "fabric": "7.4.0",
     "file-saver": "^2.0.5",
-    "moment": "^2.30.1",
+    "moment": "^2.31.0",
     "rrweb": "2.2.0",
     "rrweb-player": "1.0.0-alpha.4",
-    "uuid": "^11.0.3"
+    "uuid": "^11.1.1"
   },
   "devDependencies": {
     "@extension/hmr": "workspace:*",

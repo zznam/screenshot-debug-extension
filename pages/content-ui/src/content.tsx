@@ -294,14 +294,7 @@ const Content = ({
           />
         </main>
 
-        <Footer
-          tool={activeElement?.name}
-          zoom={100}
-          file={title}
-          onZoomChange={zoom => {
-            console.log('zoom', zoom);
-          }}
-        />
+        <Footer tool={activeElement?.name} zoom={100} file={title} />
       </DialogContent>
     </Dialog>
   );

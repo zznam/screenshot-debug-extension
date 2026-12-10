@@ -403,11 +403,8 @@ const captureTab = (): Promise<string> =>
     chrome.runtime.sendMessage({ action: 'captureVisibleTab' }, response => {
       if (chrome.runtime.lastError) {
         // Error from Chrome's runtime
-        console.log('chrome.runtime.lastError.message', chrome.runtime.lastError.message);
-
         reject(new Error(chrome.runtime.lastError.message));
       } else if (!response || !response.success) {
-        console.log('response?.message', response?.message);
         // Error from the response itself
         reject(new Error(response?.message || 'Failed to capture screenshot.'));
       } else {
