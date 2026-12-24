@@ -28,7 +28,7 @@
     "@rollup/plugin-sucrase": "^5.2.0",
     "@types/ws": "^8.18.2",
     "esm": "^3.2.25",
-    "rollup": "^5.2.0",
+    "rollup": "^4.38.0",
     "ts-node": "^10.9.2",
     "ws": "^8.23.4"
   }

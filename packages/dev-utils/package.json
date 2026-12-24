@@ -23,6 +23,6 @@
   },
   "devDependencies": {
     "@extension/tsconfig": "workspace:*",
-    "type-fest": "^6.0.3"
+    "type-fest": "^4.38.0"
   }
 }
