@@ -90,15 +90,15 @@ const isContext = (value: unknown): value is AiDebugContext => {
   const context = value as Partial<AiDebugContext>;
   return Boolean(
     context &&
-      typeof context.sourceUrl === 'string' &&
-      typeof context.sourceTitle === 'string' &&
-      typeof context.capturedAt === 'number' &&
-      Number.isFinite(context.capturedAt) &&
-      !Number.isNaN(new Date(context.capturedAt).getTime()) &&
-      (context.screenshotDataUrl === null ||
-        (typeof context.screenshotDataUrl === 'string' &&
-          /^data:image\/(?:png|jpe?g|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(context.screenshotDataUrl))) &&
-      Array.isArray(context.records),
+    typeof context.sourceUrl === 'string' &&
+    typeof context.sourceTitle === 'string' &&
+    typeof context.capturedAt === 'number' &&
+    Number.isFinite(context.capturedAt) &&
+    !Number.isNaN(new Date(context.capturedAt).getTime()) &&
+    (context.screenshotDataUrl === null ||
+      (typeof context.screenshotDataUrl === 'string' &&
+        /^data:image\/(?:png|jpe?g|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(context.screenshotDataUrl))) &&
+    Array.isArray(context.records),
   );
 };
 

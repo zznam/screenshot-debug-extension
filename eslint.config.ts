@@ -7,8 +7,11 @@ import jsxA11y from 'eslint-plugin-jsx-a11y';
 import eslintPluginPrettierRecommended from 'eslint-plugin-prettier/recommended';
 import reactPlugin from 'eslint-plugin-react';
 import { browser, es2020, node } from 'globals';
+// ESLint 9.28's defineConfig() types reject these shared configs, so keep typescript-eslint's helper for now.
+// eslint-disable-next-line import-x/no-deprecated
 import { config, configs as tsConfigs, parser as tsParser } from 'typescript-eslint';
 
+// eslint-disable-next-line import-x/no-deprecated
 export default config(
   // Shared configs
   js.configs.recommended,
