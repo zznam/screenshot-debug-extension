@@ -157,7 +157,7 @@ The Husky pre-commit hook runs the repository's installed `lint-staged` executab
 
 ## Continuous integration and coverage
 
-`Extension CI` runs on pull requests, pushes to `main`, and manual dispatch. It uses the pinned Node/pnpm versions and frozen lockfile, checks formatting and lint, type-checks all workspaces (including browser tests), and runs unit tests with coverage. A separate job builds the production Chrome extension and checks its manifest assets. Chromium tests run against that exact build with a local mock AI responder; no API key or paid API calls are needed. The installable ZIP is published as a workflow artifact only after the quality and browser jobs pass. No store submission or automatic deployment occurs.
+`Extension CI` runs on pull requests, pushes to `main`, and manual dispatch. It uses the pinned Node/pnpm versions and frozen lockfile, checks formatting and lint, type-checks all workspaces (including browser tests), and runs unit tests with coverage. A second job builds the production Chrome extension and checks its manifest assets, then Chromium tests run against that exact build with a local mock AI responder; no API key or paid API calls are needed. The installable ZIP is published as a workflow artifact on `main` and manual runs, only after both jobs pass. CodeQL scans run nightly. No store submission or automatic deployment occurs.
 
 Failed runs retain HTML coverage reports and Playwright reports, screenshots, and traces for 14 days. Dependency updates cover both npm packages and pinned GitHub Actions. The old workflow that automatically retargeted pull requests to `develop` has been removed; this fork uses `main`.
 
