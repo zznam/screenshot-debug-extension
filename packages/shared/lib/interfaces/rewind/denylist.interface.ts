@@ -1,7 +1,5 @@
 export type HostPattern =
-  | { type: 'exact'; host: string }
-  | { type: 'suffix'; suffix: string }
-  | { type: 'prefix'; prefix: string };
+  { type: 'exact'; host: string } | { type: 'suffix'; suffix: string } | { type: 'prefix'; prefix: string };
 
 export type PathHint = { type: 'contains'; value: string };
 

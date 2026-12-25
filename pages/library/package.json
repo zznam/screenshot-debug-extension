@@ -24,7 +24,7 @@
     "@extension/shared": "workspace:*",
     "@extension/storage": "workspace:*",
     "@extension/ui": "workspace:*",
-    "fflate": "0.8.2",
+    "fflate": "0.8.4",
     "tesseract.js": "7.0.0"
   },
   "devDependencies": {

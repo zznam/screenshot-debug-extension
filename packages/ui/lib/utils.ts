@@ -10,7 +10,7 @@ export const getShadowRoot = () => {
   const shadowHost = document.querySelector('#brie-root');
   const shadowRoot = shadowHost?.shadowRoot?.getElementById('brie-content');
 
-  if (!shadowRoot) console.log('No Shadow Root');
+  if (!shadowRoot) console.warn('[brie] Shadow root #brie-content not found');
 
   return shadowRoot;
 };

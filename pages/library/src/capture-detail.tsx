@@ -26,11 +26,11 @@ const CaptureDetail = ({ id }: { id: string }) => {
   const operation = useRef(false);
   const dirty = Boolean(
     capture &&
-      (title !== capture.title ||
-        tags !== capture.tags.join(', ') ||
-        favorite !== Boolean(capture.favorite) ||
-        workflowStatus !== (capture.workflowStatus ?? 'open') ||
-        notes !== (capture.notes ?? '')),
+    (title !== capture.title ||
+      tags !== capture.tags.join(', ') ||
+      favorite !== Boolean(capture.favorite) ||
+      workflowStatus !== (capture.workflowStatus ?? 'open') ||
+      notes !== (capture.notes ?? '')),
   );
   const allowNavigation = useUnsavedChanges(dirty || busy);
   useEffect(() => {

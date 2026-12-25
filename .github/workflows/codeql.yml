@@ -11,13 +11,11 @@
 #
 name: 'CodeQL Advanced'
 
+# Nightly instead of per change, so scans do not hold back other runs. Start it by hand to scan a branch now.
 on:
-  push:
-    branches: ['main', 'develop']
-  pull_request:
-    branches: ['main', 'develop']
   schedule:
-    - cron: '30 3 * * 2'
+    - cron: '30 3 * * *'
+  workflow_dispatch:
 
 jobs:
   analyze:

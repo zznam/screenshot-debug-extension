@@ -72,12 +72,10 @@ export const getRecords = async (tabId: number): Promise<Record[]> => {
 
 export const addOrMergeRecords = async (tabId: number, record: Record): Promise<void> => {
   if (!tabId || tabId === -1) {
-    console.log('[addOrMergeRecords] SKIPPED: Invalid TabId (null OR -1)');
     return;
   }
 
   if (invalidRecord(record?.url || record?.pageUrl || '')) {
-    console.log('[addOrMergeRecords] SKIPPED: Invalid URL');
     return;
   }
 
