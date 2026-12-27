@@ -1,9 +1,7 @@
 {
   "extends": "./tsconfig.json",
   "compilerOptions": {
-    "outDir": "./",
     "noEmit": false
   },
-  "include": ["manifest.ts"],
-  "exclude": [""]
+  "include": ["manifest.ts"]
 }

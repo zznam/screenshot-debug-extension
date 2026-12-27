@@ -1,11 +1,10 @@
 {
   "extends": "@extension/tsconfig/base",
   "compilerOptions": {
-    "baseUrl": ".",
     "paths": {
-      "@src/*": ["src/*"]
+      "@src/*": ["./src/*"]
     },
-    "types": ["chrome", "node"]
+    "types": ["chrome", "node", "vite/client"]
   },
   "include": ["src", "vite.config.mts", "tailwind.config.ts"]
 }
